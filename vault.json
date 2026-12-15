@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "kdf": {
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "iterations": 600000,
+    "salt": "TmY1e/6qfeUW7dJZoj5/3w=="
+  },
+  "cipher": {
+    "algorithm": "AES-256-GCM",
+    "nonce": "2jf6YlWkCAqgekuW"
+  },
+  "ciphertext": "Mp7WrhvfhYyyZTUf2OqFuMJGCpoBe5G0zWK6tLUD0zSyj9+LS/7emiZ3vXWzJ41IbNKDzuCzbDY0kTMhN0DCMbvrv8190PKnBowMq7NtCTf8zpx/2yOXyDvbK81//8640GeuUyd9b4H5upYPKbDTIWoPafmEW+TO/SEmRZLyRfiqIho6lDhMCwH6IcDsfsk22K2VH7TWrpgdozM4Abo="
+}
